@@ -2,7 +2,6 @@
 import json, os
 from datetime import datetime, date
 
-import os
 BASE = os.path.dirname(os.path.abspath(__file__))
 with open(os.path.join(BASE, "datos_convocatorias.json"), encoding="utf-8") as f:
     datos = json.load(f)
