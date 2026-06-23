@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(gh auth status 2>&1)",
+      "PowerShell(Get-Command gh -ErrorAction SilentlyContinue; where.exe gh 2>$null; ls \"C:\\\\Program Files\\\\GitHub CLI\\\\\" 2>$null; ls \"$env:LOCALAPPDATA\\\\Programs\\\\GitHub CLI\\\\\" 2>$null)",
+      "PowerShell($env:PATH += \";C:\\\\Program Files\\\\GitHub CLI\"; gh auth status 2>&1)"
+    ]
+  }
+}
